@@ -99,19 +99,19 @@ a = | 3 |
 
 向量的长度称为**模（Norm / Magnitude）**，二维向量的长度可以使用勾股定理计算：
 
-$
+$$
 |a| = \sqrt{x^2+y^2}
-$
+$$
 
 例子：
 
-$
+$$
 a=\begin{pmatrix}3\\4\end{pmatrix}
-$
+$$
 
-$
+$$
 |a|=\sqrt{3^2+4^2}=\sqrt{25}=5
-$
+$$
 
 学习记录：对于向量 (6, 8)，其模为 10。
 
@@ -119,39 +119,39 @@ $
 
 对于两个同维度的实数向量：
 
-$
+$$
 a=\begin{pmatrix}a_1\\a_2\end{pmatrix},
 \quad
 b=\begin{pmatrix}b_1\\b_2\end{pmatrix}
-$
+$$
 
 点积定义为：
 
-$
+$$
 a\cdot b=a_1b_1+a_2b_2
-$
+$$
 
 **计算方法：对应分量分别相乘，再把乘积相加。**
 
 例子：
 
-$
+$$
 a=\begin{pmatrix}2\\3\end{pmatrix},
 \quad
 b=\begin{pmatrix}4\\5\end{pmatrix}
-$
+$$
 
-$
+$$
 a\cdot b=2\times4+3\times5=23
-$
+$$
 
 点积的结果是一个**标量**，不是向量。
 
 ### 点积的几何意义
 
-$
+$$
 a\cdot b=|a||b|\cos\theta
-$
+$$
 
 其中 $\theta$ 是两个非零向量之间的夹角。
 
@@ -163,9 +163,9 @@ $
 
 特别注意：
 
-$
+$$
 a\cdot b=0 \iff a\perp b
-$
+$$
 
 这里讨论的是两个**非零向量**。
 
@@ -173,17 +173,17 @@ $
 
 如果 a、b 都写成列向量，那么：
 
-$
+$$
 a\cdot b=a^Tb
-$
+$$
 
 例如：
 
-$
+$$
 \begin{pmatrix}1&2\end{pmatrix}
 \begin{pmatrix}3\\4\end{pmatrix}
 =1\times3+2\times4=11
-$
+$$
 
 ## 五、向量的几种“相乘”方式
 
@@ -199,13 +199,13 @@ $
 
 例如：
 
-$
+$$
 \begin{pmatrix}1\\2\end{pmatrix}
 \odot
 \begin{pmatrix}3\\4\end{pmatrix}
 =
 \begin{pmatrix}3\\8\end{pmatrix}
-$
+$$
 
 ### 3. 外积（Outer Product）
 
@@ -213,20 +213,20 @@ $
 
 例如：
 
-$
+$$
 \begin{pmatrix}1\\2\end{pmatrix}
 \begin{pmatrix}3&4\end{pmatrix}
 =
 \begin{pmatrix}3&4\\6&8\end{pmatrix}
-$
+$$
 
 ### 与矩阵乘法的联系
 
 矩阵乘法遵循维度规则：
 
-$
+$$
 (m\times n)(n\times p)\rightarrow(m\times p)
-$
+$$
 
 点积可以写成行向量乘列向量；外积可以写成列向量乘行向量。
 
@@ -238,37 +238,37 @@ $
 
 一般形式：
 
-$
+$$
 v=c_1v_1+c_2v_2+\cdots+c_nv_n
-$
+$$
 
 例子：
 
-$
+$$
 a=\begin{pmatrix}1\\2\end{pmatrix},
 \quad
 b=\begin{pmatrix}3\\1\end{pmatrix}
-$
+$$
 
 计算 $2a+3b$：
 
-$
+$$
 2a+3b
 =2\begin{pmatrix}1\\2\end{pmatrix}
 +3\begin{pmatrix}3\\1\end{pmatrix}
-$
+$$
 
-$
+$$
 =\begin{pmatrix}2\\4\end{pmatrix}
 +\begin{pmatrix}9\\3\end{pmatrix}
 =\begin{pmatrix}11\\7\end{pmatrix}
-$
+$$
 
 学习练习：已知 $a=(2,1)^T$、$b=(1,3)^T$，则：
 
-$
+$$
 2a-b=\begin{pmatrix}3\\-1\end{pmatrix}
-$
+$$
 
 ## 七、线性相关与线性无关（Linear Dependence & Independence）
 
@@ -278,11 +278,11 @@ $
 
 例如：
 
-$
+$$
 a=\begin{pmatrix}1\\2\end{pmatrix},
 \quad
 b=\begin{pmatrix}2\\4\end{pmatrix}
-$
+$$
 
 因为 $b=2a$，所以这两个向量线性相关。它们没有提供两个不同的方向。
 
@@ -292,11 +292,11 @@ $
 
 例如：
 
-$
+$$
 a=\begin{pmatrix}1\\0\end{pmatrix},
 \quad
 b=\begin{pmatrix}0\\1\end{pmatrix}
-$
+$$
 
 这两个向量分别沿着横轴和纵轴，不能互相通过数乘得到，因此线性无关。
 
@@ -304,9 +304,9 @@ $
 
 考察齐次向量方程：
 
-$
+$$
 c_1v_1+c_2v_2+\cdots+c_nv_n=0
-$
+$$
 
 - 如果只有所有系数都为 0 时等式成立，这组向量线性无关。
 - 如果存在不全为 0 的系数也能使等式成立，这组向量线性相关。
@@ -315,21 +315,21 @@ $
 
 第一组：
 
-$
+$$
 a=\begin{pmatrix}1\\2\end{pmatrix},
 \quad
 b=\begin{pmatrix}3\\6\end{pmatrix}
-$
+$$
 
 因为 $b=3a$，所以线性相关。
 
 第二组：
 
-$
+$$
 c=\begin{pmatrix}1\\2\end{pmatrix},
 \quad
 d=\begin{pmatrix}2\\1\end{pmatrix}
-$
+$$
 
 两个向量不在同一直线上，所以线性无关。
 
