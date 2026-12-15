@@ -342,7 +342,7 @@ d=\begin{pmatrix}2\\1\end{pmatrix}
 对于向量 $v_1,v_2,\ldots,v_k$：
 
 ```math
-\operatorname{Span}\{v_1,\ldots,v_k\}
+\mathrm{Span}\{v_1,\ldots,v_k\}
 =\{c_1v_1+\cdots+c_kv_k\mid c_i\in\mathbb R\}
 ```
 
@@ -421,7 +421,7 @@ c=a+b
 因此可以记为：
 
 ```math
-\text{Basis}=\text{Span}+\text{Linear Independence}
+\mathrm{Basis}=\mathrm{Span}+\mathrm{Linear\ Independence}
 ```
 
 基不要求向量互相垂直，也不要求向量必须沿着坐标轴。
