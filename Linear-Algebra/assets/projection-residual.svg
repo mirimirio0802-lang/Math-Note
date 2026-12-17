@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="720" viewBox="0 0 1100 720">
+<rect width="1100" height="720" fill="#ffffff"/>
+<g stroke="#222" stroke-width="3" fill="none"><path d="M80 610 H760 M120 660 V70"/><path d="M760 610 l-18 -9 v18 z" fill="#222"/><path d="M120 70 l-9 18 h18 z" fill="#222"/></g>
+<g stroke="#aaa" stroke-width="1.5"><path d="M320 604 V616 M520 604 V616 M720 604 V616 M114 410 H126 M114 210 H126"/></g>
+<g fill="#222" font-family="Arial,sans-serif" font-size="22"><text x="775" y="620">x</text><text x="100" y="55">y</text><text x="105" y="642">O</text><text x="310" y="642">1</text><text x="510" y="642">2</text><text x="710" y="642">3</text><text x="85" y="418">1</text><text x="85" y="218">2</text></g>
+<path d="M120 610 L720 210" stroke="#1769e0" stroke-width="8" fill="none"/><path d="M120 610 L620 110" stroke="#16803c" stroke-width="8" fill="none"/><path d="M620 110 L720 210" stroke="#e23b35" stroke-width="8" fill="none"/>
+<circle cx="720" cy="210" r="8" fill="#1769e0"/><circle cx="620" cy="110" r="8" fill="#16803c"/>
+<path d="M638 128 l18 18 l-18 18" stroke="#222" stroke-width="3" fill="none"/>
+<g font-family="Arial,sans-serif" font-size="25" font-weight="bold"><text x="735" y="205" fill="#1769e0">a = (3, 2)</text><text x="455" y="88" fill="#16803c">p = (2.5, 2.5)</text><text x="745" y="300" fill="#d22">r = (0.5, -0.5)</text><text x="360" y="380" fill="#16803c">b direction: y = x</text></g>
+<rect x="790" y="390" width="280" height="220" rx="18" fill="#f6f4ff" stroke="#9a7bd1" stroke-width="2"/>
+<g font-family="Arial,sans-serif" font-size="22" fill="#222"><text x="815" y="430" font-weight="bold">Key relationships</text><text x="815" y="475">a = p + r</text><text x="815" y="520">r = a - p</text><text x="815" y="565">r · b = 0</text><text x="815" y="595">r ⟂ b</text></g>
+<text x="120" y="690" font-family="Arial,sans-serif" font-size="18" fill="#555">Blue: original vector   Green: projection   Red: residual</text>
+</svg>
