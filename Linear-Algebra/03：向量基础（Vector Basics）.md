@@ -658,7 +658,7 @@ A=\begin{pmatrix}a&b\\c&d\end{pmatrix}
 \det(A)=ad-bc
 ```
 
-当 `ad-bc\neq0` 时，逆矩阵存在：
+当 `ad-bc\neq0` 时，逆矩阵存在，且两列向量线性无关：
 
 ```math
 A^{-1}=\frac{1}{ad-bc}
