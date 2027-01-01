@@ -251,19 +251,22 @@ R_1\to R_1-2R_2
 
 对于二阶矩阵：
 
-$
-A=\begin{pmatrix}a&b\\c&d\end{pmatrix}
-$
+$$
+A=\begin{pmatrix}
+a&b\\
+c&d
+\end{pmatrix}
+$$
 
 先计算行列式：
 
-$
+$$
 \det(A)=ad-bc
-$
+$$
 
-当 $ad-bc\ne 0$ 时，矩阵可逆，其逆矩阵为：
+当行列式不等于 0 时，矩阵可逆，其逆矩阵为：
 
-$
+$$
 \boxed{
 A^{-1}=\frac{1}{ad-bc}
 \begin{pmatrix}
@@ -271,25 +274,35 @@ d&-b\\
 -c&a
 \end{pmatrix}
 }
-$
+$$
 
 **记忆方法：**
+
 1. 主对角线上的 $a,d$ 交换位置。
 2. 另外两个元素 $b,c$ 分别变号。
 3. 最后整体除以行列式 $ad-bc$。
 
 **例子：**
 
-$
-A=\begin{pmatrix}1&2\\3&7\end{pmatrix},
-\qquad \det(A)=1\times7-2\times3=1
-$
+$$
+A=\begin{pmatrix}
+1&2\\
+3&7
+\end{pmatrix}
+$$
+
+$$
+\det(A)=1\times7-2\times3=1
+$$
 
 因此：
 
-$
-A^{-1}=\begin{pmatrix}7&-2\\-3&1\end{pmatrix}
-$
+$$
+A^{-1}=\begin{pmatrix}
+7&-2\\
+-3&1
+\end{pmatrix}
+$$
 
 **注意：** 如果 $ad-bc=0$，矩阵不可逆，不存在逆矩阵。二阶公式适合快速计算；三阶及更高阶矩阵可以继续使用增广矩阵法。
 
